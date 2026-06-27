@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amey Morje | Backend Engineer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Amey Morje home">
+        <span>AM</span>
+        <strong>Amey Morje</strong>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#systems">Systems</a>
+        <a href="#stack">Stack</a>
+        <a href="#beyond">Beyond</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Backend engineer for high-throughput systems</p>
+          <h1 id="hero-title">I build APIs, pipelines, and services that stay calm under load.</h1>
+          <p class="hero-lede">
+            Senior backend engineer with 5+ years in ad-tech, recommendation systems,
+            serving-path migrations, and performance-focused backend platforms.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#work">View engineering stories</a>
+            <a class="secondary-action" href="mailto:morje.amey@gmail.com?subject=Backend%20Role%20Opportunity">Contact me</a>
+          </div>
+        </div>
+
+        <section class="system-map" aria-label="Backend system visual">
+          <div class="map-header">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>production thinking</span>
+          </div>
+          <div class="map-grid">
+            <div class="map-node node-api">
+              <span>REST APIs</span>
+              <strong>~1K QPS</strong>
+            </div>
+            <div class="map-line line-one" aria-hidden="true"></div>
+            <div class="map-node node-stream">
+              <span>Kafka flows</span>
+              <strong>serving path</strong>
+            </div>
+            <div class="map-line line-two" aria-hidden="true"></div>
+            <div class="map-node node-rank">
+              <span>Ranking</span>
+              <strong>recommendations</strong>
+            </div>
+            <div class="map-node node-cache">
+              <span>Low latency</span>
+              <strong>-250 ms</strong>
+            </div>
+            <div class="map-node node-metrics">
+              <span>Business lift</span>
+              <strong>$120K/mo</strong>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="proof-strip" aria-label="Impact metrics">
+        <div>
+          <span>Scale handled</span>
+          <strong>3M impressions/day</strong>
+        </div>
+        <div>
+          <span>Latency improved</span>
+          <strong>250 ms faster</strong>
+        </div>
+        <div>
+          <span>Throughput scaled</span>
+          <strong>10-12 QPS to 50 QPS</strong>
+        </div>
+        <div>
+          <span>Experiment impact</span>
+          <strong>25% to 2% low traffic</strong>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected engineering stories</p>
+          <h2 id="work-title">Proof without pretending every project needs a landing page.</h2>
+          <p>
+            Until the side-project catalog is ready, the portfolio can still show the
+            problems I solve: performance, throughput, recommendation quality, and
+            production migration work.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card featured-story">
+            <div class="story-topline">
+              <span>Serving path migration</span>
+              <strong>Backend systems</strong>
+            </div>
+            <h3>Moved traffic through faster recommendation flows without hurting delivery.</h3>
+            <p>
+              Worked on backend experiments and serving-path changes for ad-tech systems
+              where latency, impression quality, and delivery stability all mattered.
+            </p>
+            <dl class="result-list">
+              <div>
+                <dt>Latency</dt>
+                <dd>-250 ms</dd>
+              </div>
+              <div>
+                <dt>Traffic</dt>
+                <dd>~1K QPS</dd>
+              </div>
+              <div>
+                <dt>Domain</dt>
+                <dd>ad-tech</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="story-card">
+            <div class="story-topline">
+              <span>Recommendation throughput</span>
+              <strong>Data pipelines</strong>
+            </div>
+            <h3>Scaled keyword recommendation throughput for higher-volume workflows.</h3>
+            <p>
+              Improved pipeline capacity while keeping the system practical for production
+              constraints and downstream serving needs.
+            </p>
+            <dl class="result-list compact">
+              <div>
+                <dt>Before</dt>
+                <dd>10-12 QPS</dd>
+              </div>
+              <div>
+                <dt>After</dt>
+                <dd>50 QPS</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="story-card">
+            <div class="story-topline">
+              <span>Experiment quality</span>
+              <strong>Ranking systems</strong>
+            </div>
+            <h3>Improved impression outcomes across large-scale recommendation experiments.</h3>
+            <p>
+              Focused on measurable backend impact: better traffic allocation, stronger
+              recommendation performance, and clearer experiment feedback loops.
+            </p>
+            <dl class="result-list compact">
+              <div>
+                <dt>Lift</dt>
+                <dd>30%</dd>
+              </div>
+              <div>
+                <dt>Scale</dt>
+                <dd>3M/day</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="section systems-section" id="systems" aria-labelledby="systems-title">
+        <div class="section-heading">
+          <p class="eyebrow">How I think</p>
+          <h2 id="systems-title">Backend strengths shown as decisions, not badges.</h2>
+        </div>
+
+        <div class="decision-board">
+          <article>
+            <span>01</span>
+            <h3>Design APIs around workflows</h3>
+            <p>
+              Start with the user or service flow, then shape endpoints, payloads,
+              validation, and failure states around the real operation.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Measure before optimizing</h3>
+            <p>
+              Treat latency, QPS, queue depth, and experiment outcomes as design inputs,
+              not post-release trivia.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Prefer boring reliability</h3>
+            <p>
+              Use clear data models, idempotent jobs, safe migrations, and observability
+              before chasing novelty.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stack-section" id="stack" aria-labelledby="stack-title">
+        <div class="section-heading">
+          <p class="eyebrow">Stack</p>
+          <h2 id="stack-title">Tools I use to ship backend systems.</h2>
+        </div>
+
+        <div class="stack-grid">
+          <article>
+            <h3>Backend</h3>
+            <p>Java, Python, Spring Boot, Node.js, REST APIs</p>
+          </article>
+          <article>
+            <h3>Data and infra</h3>
+            <p>Kafka, Aerospike, Redis, MySQL, MongoDB, Milvus</p>
+          </article>
+          <article>
+            <h3>AI-adjacent systems</h3>
+            <p>LLMs, NLP, vector embeddings, Scikit-Learn, Pandas</p>
+          </article>
+          <article>
+            <h3>Delivery</h3>
+            <p>Prometheus, Grafana, Jenkins, Docker, CI/CD</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section beyond-section" id="beyond" aria-labelledby="beyond-title">
+        <div class="section-heading">
+          <p class="eyebrow">Beyond backend</p>
+          <h2 id="beyond-title">Close to the product side of technology, too.</h2>
+          <p>
+            Outside backend engineering, I have been part of invite-only product
+            feedback and beta programs for flagship consumer technology. It adds
+            a useful product-quality lens to how I think about software.
+          </p>
+        </div>
+
+        <div class="beyond-grid">
+          <article class="beyond-card">
+            <span>Global product feedback</span>
+            <h3>Represented India at OnePlus Global Open Ears Forum in Italy.</h3>
+            <p>
+              Invited to share structured feedback on OxygenOS with OnePlus,
+              bringing a user, product, and software-quality perspective to the discussion.
+            </p>
+          </article>
+          <article class="beyond-card">
+            <span>Beta testing</span>
+            <h3>Tested OnePlus 13 Series and OxygenOS flagship beta rollouts.</h3>
+            <p>
+              Participated in beta programs for OnePlus 13 Series devices and
+              OxygenOS 15 and 16 rollouts, reporting product behavior and release feedback.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-band" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Available for backend roles</p>
+          <h2 id="contact-title">Let’s talk about APIs, scale, and systems that need careful hands.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="primary-action" href="mailto:morje.amey@gmail.com?subject=Backend%20Role%20Opportunity">morje.amey@gmail.com</a>
+          <a class="secondary-action" href="https://github.com/amey-morje">GitHub</a>
+          <a class="secondary-action" href="https://linkedin.com/in/amey-morje">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
